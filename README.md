@@ -156,7 +156,7 @@ Just declare a new dependency in your dependency management system as such:
 ```xml
 
 <dependency>
-    <groupId>org.simfun</groupId>
+    <groupId>com.lolplane</groupId>
     <artifactId>validation</artifactId>
     <version>1.0.0</version>
 </dependency>
@@ -165,7 +165,7 @@ Just declare a new dependency in your dependency management system as such:
 #### Gradle
 
 ```groovy
-dependencies { testImplementation "org.simfun:validation:1.0.0" }
+dependencies { testImplementation "com.lolplane:validation:1.0.0" }
 ```
 
 <!-- USAGE EXAMPLES -->

@@ -1,11 +1,10 @@
-package org.simfun.validation;
+package com.lolplane.validation;
 
 import java.util.Collection;
 import java.util.List;
 import java.util.Objects;
 import java.util.function.Function;
 import java.util.function.Predicate;
-import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 public final class ValidationStep<T> {
@@ -49,14 +48,14 @@ public final class ValidationStep<T> {
     }
 
     private List<Validator<T>> combineValidators(List<Validator<T>> validators, Validator<T> validator) {
-        return Stream.of(validators, List.of(validator)).flatMap(Collection::stream).collect(Collectors.toList());
+        return Stream.of(validators, List.of(validator)).flatMap(Collection::stream).toList();
     }
 
     private List<String> completeValidation(T source) {
         return validators.stream()
                          .filter(validator -> !validator.validate(source))
                          .map(validator -> validator.getErrorMessage(source))
-                         .collect(Collectors.toList());
+                .toList();
     }
 
     /**

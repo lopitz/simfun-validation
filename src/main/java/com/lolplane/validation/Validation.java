@@ -1,4 +1,4 @@
-package org.simfun.validation;
+package com.lolplane.validation;
 
 import java.util.Objects;
 import java.util.function.Function;
